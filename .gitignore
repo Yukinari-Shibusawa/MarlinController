@@ -1,0 +1,11 @@
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile.cmake
+Testing/
+motion
+move
+MarlinController_開発報告.md
