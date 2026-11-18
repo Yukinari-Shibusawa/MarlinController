@@ -1,0 +1,10 @@
+# MarlinController CLI configuration.
+# Limits are in millimeters; feedrate is in millimeters per minute.
+[limits]
+x_mm = 220
+y_mm = 220
+z_mm = 250
+
+# Motion defaults
+[motion]
+default_feedrate_mm_min = 1000
