@@ -8,4 +8,6 @@ Makefile.cmake
 Testing/
 motion
 move
-MarlinController_開発報告.md
+
+# 開発報告（ローカルの作業メモ）はリポジトリに含めない
+*_開発報告.md
