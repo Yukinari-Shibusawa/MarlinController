@@ -1,55 +1,57 @@
 # MarlinController
 
-## 概要
+**English** | [日本語](README.ja.md)
 
-C++17で実装した汎用モーションコントローラーライブラリと、Marlinと対話する実験用CLIです。
-公開APIは特定用途に依存せず、通信層を差し替えられる構成です。現在の実通信実装は
-LinuxのUSBシリアル経由でMarlin G-codeを送信します。
+## Overview
 
-## 主な機能
+A general-purpose motion controller library written in C++17, with an experimental CLI for talking to Marlin.
+The public API is not tied to any particular application, and the communication layer can be replaced. The current
+real-hardware implementation sends Marlin G-code over USB serial on Linux.
 
-- XYZ単軸移動、複数軸補間、XY/XZ全円弧の位置・移動制限を管理する`motion::MotionController`
-- 通信方式の抽象インターフェース`MotionTransport`とMarlin実装
-- 位置・距離はmm、送り速度はmm/minで扱う公開API
-- モック通信・疑似端末を使い、実機を動かさないテスト
+## Features
 
-## 必要環境
+- `motion::MotionController`, which manages position and travel limits for single-axis XYZ moves, interpolated multi-axis moves and full XY/XZ circles
+- `MotionTransport`, an abstract communication interface, and its Marlin implementation
+- A public API that uses mm for position and distance, and mm/min for feed rate
+- Tests that use mock communication and pseudo-terminals, and never move real hardware
 
-- CMake 3.16以降
-- C++17対応コンパイラ
-- Linux環境（USBシリアルのMarlin通信を利用する場合）
+## Requirements
 
-## ビルドとテスト
+- CMake 3.16 or later
+- A C++17 compiler
+- Linux (for Marlin communication over USB serial)
+
+## Build and test
 
 ```sh
 make build
 make test
 ```
 
-## クイックスタート
+## Quick start
 
-CLIを起動する場合は、使用するシリアルポートを明示します。
+Specify the serial port explicitly when you start the CLI.
 
 ```sh
 ./build/MarlinController --port /dev/ttyUSB0
 ```
 
-ライブラリAPIの組み込み例、位置原点の扱い、移動制限、実機を安全に操作する手順は
-利用ガイドを参照してください。ライブラリの`move`/`moveTo`は実機を動かします。
+See the usage guide for library examples, how the position origin is handled, travel limits, and how to operate real
+hardware safely. The library's `move`/`moveTo` functions move the real machine.
 
-## 詳細ドキュメント
+## Documentation
 
-- [利用ガイド](docs/USAGE.md) — API、設定、CLI、実機操作と安全上の注意
-- [開発ガイド](docs/DEVELOPMENT.md) — 構成、テスト、変更手順、手動受け入れ試験
+- [Usage guide (Japanese)](docs/USAGE.md): API, configuration, CLI, operating real hardware and safety notes
+- [Development guide (Japanese)](docs/DEVELOPMENT.md): structure, tests, how to make changes, manual acceptance tests
 
-## ライセンスと免責事項
+## License and disclaimer
 
-[MIT License](LICENSE)で公開しています。コピー、改変、再配布、商用利用は自由です。
+Released under the [MIT License](LICENSE). You are free to copy, modify, redistribute and use it commercially.
 
-本ソフトウェアは現状有姿（AS IS）で提供され、動作・安全性・特定目的への適合性を含め、
-いかなる保証もありません。利用は**すべて利用者自身の責任**で行ってください。
-作者は、本ソフトウェアの利用または利用不能によって生じたいかなる損害（機器の破損、
-けが、火災、データの損失、第三者への損害などを含む）についても責任を負いません。
+This software is provided "AS IS", without warranty of any kind, including any warranty of operation, safety or
+fitness for a particular purpose. **You use it entirely at your own risk.**
+The author is not liable for any damage arising from the use of, or inability to use, this software (including
+equipment damage, injury, fire, data loss and damage to third parties).
 
-モーターやポンプなどの実機を動かす場合は、可動範囲、配線、電源、非常停止を利用者自身で確認し、
-人や物に危害が及ばない環境で、低速・小さな動作から試してください。
+Before running real hardware such as motors or pumps, check the range of motion, wiring, power supply and emergency
+stop yourself. Start with slow, small movements in an environment where no person or property can be harmed.
