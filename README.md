@@ -2,6 +2,8 @@
 
 **English** | [日本語](README.ja.md)
 
+[![CI](https://github.com/Yukinari-Shibusawa/MarlinController/actions/workflows/ci.yml/badge.svg)](https://github.com/Yukinari-Shibusawa/MarlinController/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)
+
 ## Overview
 
 A general-purpose motion controller library written in C++17, with an experimental CLI for talking to Marlin.
@@ -43,6 +45,18 @@ hardware safely. The library's `move`/`moveTo` functions move the real machine.
 
 - [Usage guide (Japanese)](docs/USAGE.md): API, configuration, CLI, operating real hardware and safety notes
 - [Development guide (Japanese)](docs/DEVELOPMENT.md): structure, tests, how to make changes, manual acceptance tests
+
+## Related projects
+
+These libraries can be used on their own or together:
+
+| Repository | Role |
+|---|---|
+| [ArduinoController](https://github.com/Yukinari-Shibusawa/ArduinoController) | Arduino Uno GPIO output (digital, PWM, servo) over USB serial |
+| **MarlinController** (this repo) | XYZ motion through Marlin firmware G-code |
+| [BeltConveyorController](https://github.com/Yukinari-Shibusawa/BeltConveyorController) | Belt conveyor registration and motion sequences |
+| [EasyMachineLanguage](https://github.com/Yukinari-Shibusawa/EasyMachineLanguage) | Small FOR/IF control language for machine programs |
+| [MachineCoordinator](https://github.com/Yukinari-Shibusawa/MachineCoordinator) | Combines the libraries above into one machine |
 
 ## License and disclaimer
 

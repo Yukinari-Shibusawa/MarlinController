@@ -2,6 +2,8 @@
 
 [English](README.md) | **日本語**
 
+[![CI](https://github.com/Yukinari-Shibusawa/MarlinController/actions/workflows/ci.yml/badge.svg)](https://github.com/Yukinari-Shibusawa/MarlinController/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)
+
 ## 概要
 
 C++17で実装した汎用モーションコントローラーライブラリと、Marlinと対話する実験用CLIです。
@@ -43,6 +45,18 @@ CLIを起動する場合は、使用するシリアルポートを明示しま�
 
 - [利用ガイド](docs/USAGE.md) — API、設定、CLI、実機操作と安全上の注意
 - [開発ガイド](docs/DEVELOPMENT.md) — 構成、テスト、変更手順、手動受け入れ試験
+
+## 関連プロジェクト
+
+以下のライブラリは単独でも、組み合わせても使えます。
+
+| リポジトリ | 役割 |
+|---|---|
+| [ArduinoController](https://github.com/Yukinari-Shibusawa/ArduinoController) | USBシリアル経由のArduino Uno GPIO出力（デジタル・PWM・サーボ） |
+| **MarlinController** （このリポジトリ） | MarlinファームウェアのG-codeによるXYZ移動 |
+| [BeltConveyorController](https://github.com/Yukinari-Shibusawa/BeltConveyorController) | ベルトコンベアの登録と動作シーケンス |
+| [EasyMachineLanguage](https://github.com/Yukinari-Shibusawa/EasyMachineLanguage) | 機械プログラム用のFOR/IF制御言語 |
+| [MachineCoordinator](https://github.com/Yukinari-Shibusawa/MachineCoordinator) | 上記ライブラリを組み合わせて1台の機械として動かす |
 
 ## ライセンスと免責事項
 
