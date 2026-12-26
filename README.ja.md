@@ -8,7 +8,7 @@
 
 [![デモ: 3Dプリンター転用自動給水機](https://img.youtube.com/vi/6bAElQh5MVo/hqdefault.jpg)](https://www.youtube.com/watch?v=6bAElQh5MVo)
 
-これらのライブラリで制作した、3Dプリンター転用の自動給水機の試作です（[YouTubeで見る](https://www.youtube.com/watch?v=6bAElQh5MVo)）。
+MachineCoordinator・ArduinoController・MarlinController・EasyMachineLanguageで制作した、3Dプリンター転用の自動給水機の試作です（[YouTubeで見る](https://www.youtube.com/watch?v=6bAElQh5MVo)）。
 
 ## 概要
 

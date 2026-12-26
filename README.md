@@ -8,7 +8,7 @@
 
 [![Demo: automatic water dispenser converted from a 3D printer](https://img.youtube.com/vi/6bAElQh5MVo/hqdefault.jpg)](https://www.youtube.com/watch?v=6bAElQh5MVo)
 
-Prototype automatic water dispenser converted from a 3D printer, built with these libraries ([watch on YouTube](https://www.youtube.com/watch?v=6bAElQh5MVo)).
+Prototype automatic water dispenser converted from a 3D printer, built with MachineCoordinator, ArduinoController, MarlinController and EasyMachineLanguage ([watch on YouTube](https://www.youtube.com/watch?v=6bAElQh5MVo)).
 
 ## Overview
 
